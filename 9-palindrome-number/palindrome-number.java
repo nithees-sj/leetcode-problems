@@ -1,6 +1,6 @@
 class Solution {
     public boolean isPalindrome(int x) {
-        int number  = x;
+        int number = x;
         int reverse = 0;
 
         if(number<0){
@@ -12,6 +12,6 @@ class Solution {
             reverse = (reverse*10)+lastNumber;
             number/=10;
         }
-        return x == reverse;
+        return reverse == x;
     }
 }
